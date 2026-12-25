@@ -1,0 +1,5 @@
+*.wdb
+*.vcd
+work-obj*.cf
+.Xil/
+*.jou
